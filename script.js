@@ -19,7 +19,7 @@ unitSelect.addEventListener("change", () => {
   }
 });
 
-// ---- overlay to start music ----
+//overlay to start music 
 const overlay = document.createElement("div");
 overlay.textContent = "don’t make it awkward. just click.";
 Object.assign(overlay.style, {
@@ -61,7 +61,7 @@ overlay.addEventListener("click", () => {
   });
 });
 
-// ---- comparison logic ----
+//comparison logic
 compareBtn.addEventListener("click", () => {
   let userHeight;
   const unit = unitSelect.value;
@@ -100,7 +100,7 @@ compareBtn.addEventListener("click", () => {
     humanStack.lastChild.style.height = `${humanPx * remainder}px`;
   }
 
-  // Gen Z taglines
+  //taglines
   let tagline = "";
   if (userHeight > 33000) tagline = "you literally are the Eiffel Tower, bruh 💀";
   else if (userHeight > 210) tagline = "walking skyscraper kinda vibes";
