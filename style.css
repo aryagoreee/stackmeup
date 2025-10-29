@@ -119,7 +119,7 @@ button:hover {
   display: block;
   margin: 0;
 }
- mobile responsiveness 
+/* mobile responsiveness */
 @media (max-width: 768px) {
   #main {
     flex-direction: column;
@@ -143,7 +143,7 @@ button:hover {
     margin-top: 40px;
   }
 
-
+  /* keep tower + human side by side */
   #stackContainer {
     flex-direction: row;
     align-items: flex-end;
