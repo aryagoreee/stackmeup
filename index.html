@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StackMeUp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 id="title">StackMeUp</h1>
+
+  <div id="main">
+    <div id="left">
+      <div class="input-box">
+        <input type="number" id="heightInput" placeholder="your height (cm)" />
+        <select id="unitSelect">
+          <option value="cm">cm</option>
+          <option value="ft">ft + in</option>
+        </select>
+      </div>
+
+      <!-- feet/inch inputs hidden initially -->
+      <div id="ftInInputs">
+        <input type="number" id="heightFt" placeholder="ft" />
+        <input type="number" id="heightIn" placeholder="in" />
+      </div>
+
+      <button id="compareBtn">stack me up</button>
+      <p id="resultText"></p>
+    </div>
+
+    <div id="right">
+      <div id="stackContainer">
+        <div id="human-stack"></div>
+        <img id="tower" src="tower.png" alt="Eiffel Tower" />
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
